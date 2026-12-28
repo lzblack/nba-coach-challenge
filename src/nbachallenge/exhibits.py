@@ -357,7 +357,7 @@ def table_value(c19: dict, c22: dict, c38: dict | None = None) -> str:
              "The break-even skill SD is the one at which skill would matter as much as the thresholds do. "
              f"If a corrected foul were also worth a possession, the break-even would range from {min(be):.3f} to {max(be):.3f}. "
              f"Value of a timeout: {c22['timeout_points']:+.3f} points (95% interval {c22['timeout_points_ci'][0]:+.3f} to {c22['timeout_points_ci'][1]:+.3f}) from equation (5), "
-             f"and {c22['all games, logit']['points']:+.3f} points ({c22['all games, logit']['ci'][0]:+.3f} to {c22['all games, logit']['ci'][1]:+.3f}) from a logistic regression on all {c22['all games, logit']['games']:,} games with a margin of ten points or fewer two minutes before the end.")
+             f"and {c22['all games, logit']['points']:+.3f} points ({c22['all games, logit']['ci'][0]:+.3f} to {c22['all games, logit']['ci'][1]:+.3f}) from a logistic regression on all {c22['all games, logit']['games']:,} games with a margin of 10 points or fewer two minutes before the end.")
     return md("Table E.1. The value of thresholds and skill", ["Cost of a failed challenge (points)", "Value SD, thresholds", "Value SD, skill at its estimate",
                                                                 "Value SD, skill SD 0.25", "Break-even skill SD", "Gain at optimal thresholds"], rows, notes)
 
