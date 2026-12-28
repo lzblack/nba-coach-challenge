@@ -1,0 +1,7 @@
+game_id,period,clock_sec,team,call_type,reason
+0022000106,4,116.1,CHI,Foul: Personal,L2M report: the foul was correct but continuation should have been granted
+0022000909,4,21.6,UTA,Foul: Personal,L2M report: a shooting foul should have been assessed
+0022200134,5,72.9,ATL,Foul: Personal,L2M report: the foul was correct but continuation should have been awarded
+0022200536,4,66.9,GSW,Foul: Personal,L2M report: a shooting foul should have been assessed
+0022300789,4,4.7,GSW,Foul: Personal,L2M report: a shooting foul should have been assessed
+0022400708,4,50.6,GSW,Foul: Personal,L2M report: the foul was correct but continuation should have been awarded

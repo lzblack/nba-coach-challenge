@@ -1,0 +1,75 @@
+{
+ "option_value_mean": 0.050601255957968314,
+ "option_value_challenged": 0.010277885648673948,
+ "timeout_win_prob": 0.0025969998392232547,
+ "timeout_win_se": 0.015409136077649564,
+ "games": 2771,
+ "all games, logit": {
+  "points": 0.02208837586013643,
+  "se": 0.20579577266023272,
+  "ci": [
+   -0.38127133855391965,
+   0.42544809027419256
+  ],
+  "games": 4316
+ },
+ "timeout_points": 0.028685449126403438,
+ "timeout_points_ci": [
+  -0.30491305381848705,
+  0.36228395207129394
+ ],
+ "implied_cost_mean": 0.48689879544261194,
+ "implied_timeout_points": 0.4362975394846436,
+ "observed_miss_share": 0.4110898661567878,
+ "optimal_miss_share_external (timeout + option value)": {
+  "L": 0.07928670508437174,
+  "miss_share": 0.09648402680745471
+ },
+ "optimal_miss_share_ci low": {
+  "L": 0.001,
+  "miss_share": 3.237024480218231e-05
+ },
+ "optimal_miss_share_ci high": {
+  "L": 0.41288520802926226,
+  "miss_share": 0.4090868355614632
+ },
+ "budget": {
+  "team_games": 3008,
+  "window_calls": 7530,
+  "T_estimate": 0.028685449126403438,
+  "T_ci": [
+   0.0,
+   0.36228395207129394
+  ],
+  "optimal_miss_share estimate": {
+   "T": 0.028685449126403438,
+   "miss_share": 0.13812827749557946
+  },
+  "optimal_miss_share ci low": {
+   "T": 0.0,
+   "miss_share": 0.12356286103886796
+  },
+  "optimal_miss_share ci high": {
+   "T": 0.36228395207129394,
+   "miss_share": 0.4152475620289677
+  },
+  "optimal_miss_share T + option value (the static cost)": {
+   "T": 0.07928670508437174,
+   "miss_share": 0.18741604610049553
+  },
+  "T_matching_observed": 0.3552424405513885,
+  "common population": {
+   "incorrect": 561,
+   "observed": 0.4509803921568627,
+   "optimal": 0.2424517633674239,
+   "challenges observed": 740.0,
+   "challenges optimal": 2319.925014606006,
+   "optimal reach": 493.0949115211231
+  },
+  "fourth quarter": {
+   "observed": 0.4141630901287554,
+   "optimal": 0.11970500962788685,
+   "incorrect": 466
+  }
+ }
+}

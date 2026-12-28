@@ -1,0 +1,14 @@
+game_id,period,sec,field,value,reason
+0021900656,4,31.0,challenger,LAC,L2M report: the failed challenge was of a foul on a Clippers player; play-by-play: Clippers timeout before the review
+0022100086,3,207.0,challenger,,"play-by-play: the review has no timeout row, so its challenger is unknown; the log repeats GSW's first-quarter challenge at this clock"
+0022100217,3,363.0,challenger,MIA,"play-by-play: overturned to a New Orleans foul, so the call challenged was against Miami; Heat timeout after the review"
+0022500603,4,166.0,drop,true,play-by-play: one review written in two rows with the same ruling and wall-clock time
+0022500626,4,67.0,challenger,TOR,play-by-play: Raptors timeout before the review; compilation names TOR; the overturned foul gave Toronto the ball
+0022500754,1,124.0,challenger,PHI,"play-by-play: Phoenix had the ball by the call and lost it by the ruling, so Philadelphia challenged; league file names PHI"
+0021900084,4,10.0,won,false,L2M report: the coach's challenge was unsuccessful; play-by-play: the foul on Hezonja stands and the opponent shot the free throws
+0021900868,4,28.0,won,false,L2M report: the coach's challenge was unsuccessful; play-by-play: the foul on Okogie stands and the opponent shot the free throws
+0022200574,4,40.6,won,false,L2M report: the coach's challenge was unsuccessful; play-by-play: the foul on Reaves stands and the opponent shot the free throws
+0022200835,5,32.0,challenger,SAS,L2M report: the failed challenge was of a foul on a Spurs player; play-by-play: Spurs timeout at the call
+0022400345,1,17.1,period,4,"play-by-play: the only matching review is at 17.1 seconds of the fourth; the file's video link gives a time ten minutes after the challenge at 5:15 of the fourth"
+0022400345,4,17.1,drop,true,"play-by-play: the review of the challenge that the league's file puts in the first quarter"
+0022400614,4,201.0,challenger,DAL,"play-by-play: the call was a Dallas turnover, the Mavericks called the timeout before the review, and Minnesota kept the ball; the compilation names DAL"

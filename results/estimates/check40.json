@@ -1,0 +1,103 @@
+{
+ "observed_miss_share": 0.4110898661567878,
+ "fitted_miss_share": 0.41002637938007974,
+ "L_external": 0.028685449126403438,
+ "L_implied": 0.3552424405513885,
+ "lam 2": {
+  "external": {
+   "shift": -0.6737096425070687,
+   "miss_share": 0.25501081032376643,
+   "L": 0.028685449126403438,
+   "perceived_share_to_balance": 0.26526808059769397
+  },
+  "implied": {
+   "shift": 0.024390798733370012,
+   "miss_share": 0.4159985880831139,
+   "L": 0.3552424405513885,
+   "perceived_share_to_balance": 1.0455525510171222
+  },
+  "external draws": {
+   "miss_share": [
+    0.2303455893736813,
+    0.2599872272221926,
+    0.4208658062077084
+   ],
+   "share_below_observed": 0.962
+  },
+  "L_to_balance_at_fitted": 0.3366472657528148
+ },
+ "lam 2, timeout only": {
+  "external": {
+   "shift": -0.9296921558148664,
+   "miss_share": 0.20455940437573017,
+   "L": 0.028685449126403438,
+   "perceived_share_to_balance": 0.1682150720124909
+  },
+  "implied": {
+   "shift": -0.013743931801455212,
+   "miss_share": 0.4066660999575814,
+   "L": 0.3552424405513885,
+   "perceived_share_to_balance": 0.9752174604306416
+  },
+  "external draws": {
+   "miss_share": [
+    0.16465773453723717,
+    0.2120542221763608,
+    0.4120305493013866
+   ],
+   "share_below_observed": 0.9725
+  },
+  "L_to_balance_at_fitted": 0.36500136090370794
+ },
+ "lam 1": {
+  "external": {
+   "shift": -1.0441164148427624,
+   "miss_share": 0.1840008929677999,
+   "L": 0.028685449126403438,
+   "perceived_share_to_balance": 0.13263404029884698
+  },
+  "implied": {
+   "shift": -0.36092350853341,
+   "miss_share": 0.3238600728445416,
+   "L": 0.3552424405513885,
+   "perceived_share_to_balance": 0.5227762755085611
+  },
+  "external draws": {
+   "miss_share": [
+    0.16465773453723717,
+    0.18797677423490317,
+    0.32845419091662825
+   ],
+   "share_below_observed": 1.0
+  },
+  "L_to_balance_at_fitted": 0.7322371693235715
+ },
+ "within coach, cost external": {
+  "trials": 3756,
+  "coach_seasons": 152,
+  "coaches": 50,
+  "imbalance": {
+   "est": -0.002578446524500932,
+   "se": 0.03357038837553034,
+   "lr": 0.005951503922005941,
+   "p": 0.938507406490414
+  },
+  "incorrect share": {
+   "est": -0.008396300697326236,
+   "se": 0.03848921082015353,
+   "lr": 0.04748491063037363,
+   "p": 0.827498980680217
+  }
+ },
+ "within coach, cost implied": {
+  "trials": 3756,
+  "coach_seasons": 152,
+  "coaches": 50,
+  "imbalance": {
+   "est": -0.02050609554929787,
+   "se": 0.03430670875188905,
+   "lr": 0.3559198998818829,
+   "p": 0.550780997215145
+  }
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "all_window_challenges": [
+  {
+   "won": false,
+   "n": 434,
+   "with_row": 389,
+   "share_with_row": 0.8963133640552995,
+   "agree": 0.9948586118251928
+  },
+  {
+   "won": true,
+   "n": 308,
+   "with_row": 33,
+   "share_with_row": 0.10714285714285714,
+   "agree": 0.0
+  }
+ ],
+ "lead_challenges": [
+  {
+   "won": true,
+   "n": 308,
+   "with_row": 33,
+   "share_with_row": 0.10714285714285714,
+   "agree": 0.0
+  },
+  {
+   "won": false,
+   "n": 432,
+   "with_row": 387,
+   "share_with_row": 0.8958333333333334,
+   "agree": 0.9948320413436692
+  }
+ ],
+ "grades_lead": {
+  "false/none": 45,
+  "false/CC": 385,
+  "false/IC": 2,
+  "true/none": 275,
+  "true/CC": 33
+ }
+}

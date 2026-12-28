@@ -1,0 +1,58 @@
+season,team,from_date,to_date,coach_id,coach_name,pst_date,pst_note
+2019-20,BKN,2020-02-29,2020-03-06,201690,Kenny Atkinson,2020-03-07,Kenny Atkinson fired as head coach
+2019-20,BKN,2020-03-08,2020-08-13,202588,Jacque Vaughn,2020-03-07,Jacque Vaughn promoted to interim head coach
+2019-20,CHI,2020-01-25,2020-03-10,1256,Jim Boylen,2020-08-14,Jim Boylen fired as head coach (after the season)
+2019-20,CLE,2019-10-23,2020-02-18,1629706,John Beilein,2020-02-19,John Beilein resigned as head coach (his assistant's technical fouls came earlier)
+2019-20,HOU,2020-03-10,2020-08-14,1783,Mike D'Antoni,2020-09-13,Mike D'Antoni fired as head coach (after the season)
+2019-20,IND,2020-08-01,2020-08-14,1778,Nate McMillan,2020-08-26,Nate McMillan fired as head coach (after the season)
+2019-20,LAC,2020-01-14,2020-08-14,1941,Doc Rivers,2020-09-28,Doc Rivers fired as head coach (after the season)
+2019-20,NOP,2020-02-02,2020-08-13,1243,Alvin Gentry,2020-08-15,Alvin Gentry fired as head coach (after the season)
+2019-20,NYK,2019-10-23,2019-12-05,2614,David Fizdale,2019-12-06,David Fizdale fired as head coach
+2019-20,OKC,2020-08-12,2020-08-14,1627310,Billy Donovan,2020-09-08,Billy Donovan fired as head coach (after the season)
+2019-20,PHI,2020-08-05,2020-08-14,2719,Brett Brown,2020-08-24,Brett Brown fired as head coach (after the season)
+2020-21,ATL,2021-02-10,2021-02-28,202603,Lloyd Pierce,2021-03-01,Lloyd Pierce fired as head coach
+2020-21,ATL,2021-03-02,2021-04-28,1778,Nate McMillan,2021-03-01,Nate McMillan promoted to interim head coach
+2020-21,BOS,2021-05-12,2021-05-16,203535,Brad Stevens,2021-06-23,Ime Udoka hired as head coach (after the season)
+2020-21,DAL,2021-05-04,2021-05-16,1320,Rick Carlisle,2021-06-17,Rick Carlisle resigned as head coach (after the season)
+2020-21,IND,2021-05-05,2021-05-16,201765,Nate Bjorkgren,2021-06-09,Nate Bjorkgren fired as head coach (after the season)
+2020-21,MIN,2021-02-10,2021-02-20,202443,Ryan Saunders,2021-02-21,Ryan Saunders fired as head coach
+2020-21,MIN,2021-02-23,2021-04-02,202896,Chris Finch,2021-02-22,Chris Finch hired as head coach
+2020-21,NOP,2021-05-03,2021-05-16,1277,Stan Van Gundy,2021-06-16,Stan Van Gundy fired as head coach (after the season)
+2020-21,ORL,2021-05-16,2021-05-16,2168,Steve Clifford,2021-06-05,Steve Clifford fired as head coach (after the season)
+2020-21,POR,2021-04-18,2021-05-16,1337,Terry Stotts,2021-06-04,Terry Stotts fired as head coach (after the season)
+2020-21,WAS,2021-05-01,2021-05-16,2623,Scott Brooks,2021-06-16,Scott Brooks fired as head coach (after the season)
+2021-22,LAL,2022-03-03,2022-04-10,2345,Frank Vogel,2022-04-11,Frank Vogel fired as head coach (after the season)
+2021-22,SAC,2021-11-22,2022-04-10,1243,Alvin Gentry,2021-11-21,Alvin Gentry promoted to interim head coach (fired 2022-04-11)
+2022-23,ATL,2023-01-08,2023-02-20,1778,Nate McMillan,2023-02-21,Nate McMillan fired as head coach
+2022-23,ATL,2023-02-22,2023-02-25,101206,Joe Prunty,2023-02-21,Joe Prunty promoted to interim head coach
+2022-23,ATL,2023-02-27,2023-04-09,202439,Quin Snyder,2023-02-26,Quin Snyder hired as head coach
+2022-23,BKN,2022-10-27,2022-10-31,959,Steve Nash,2022-11-01,Steve Nash fired as head coach
+2022-23,BKN,2022-11-02,2023-01-22,202588,Jacque Vaughn,2022-11-01,Jacque Vaughn promoted to interim head coach
+2022-23,BOS,2022-10-18,2022-10-22,1628210,Joe Mazzulla,2022-09-22,Joe Mazzulla promoted to interim head coach
+2022-23,DET,2023-04-02,2023-04-09,1335,Dwane Casey,2023-04-09,Dwane Casey resigned as head coach (end of the season)
+2022-23,HOU,2023-04-04,2023-04-09,2152,Stephen Silas,2023-04-09,Stephen Silas fired as head coach (end of the season)
+2022-23,MIL,2023-01-09,2023-04-09,1371,Mike Budenholzer,2023-05-04,Mike Budenholzer fired as head coach (after the season)
+2022-23,PHI,2023-04-02,2023-04-09,1941,Doc Rivers,2023-05-16,Doc Rivers fired as head coach (after the season)
+2022-23,PHX,2023-04-09,2023-04-09,101273,Monty Williams,2023-05-13,Monty Williams fired as head coach (after the season)
+2022-23,TOR,2023-03-04,2023-04-09,203606,Nick Nurse,2023-04-21,Nick Nurse fired as head coach (after the season)
+2022-23,UTA,2022-10-19,2022-12-02,1628181,Will Hardy,2022-06-28,Will Hardy hired as head coach
+2023-24,BKN,2023-11-06,2024-02-18,202588,Jacque Vaughn,2024-02-19,Jacque Vaughn fired as head coach
+2023-24,MIL,2024-01-04,2024-01-22,201878,Adrian Griffin,2024-01-23,Adrian Griffin fired as head coach
+2023-24,MIL,2024-01-24,2024-01-26,101206,Joe Prunty,2024-01-23,Joe Prunty promoted to interim head coach
+2023-24,MIL,2024-01-28,2024-03-08,1941,Doc Rivers,2024-01-27,Doc Rivers hired as head coach
+2023-24,PHX,2024-03-15,2024-04-14,2345,Frank Vogel,2024-05-09,Frank Vogel fired as head coach (after the season)
+2023-24,WAS,2023-12-15,2024-01-24,1018,Wes Unseld,2024-01-25,Wes Unseld Jr. fired as head coach
+2023-24,WAS,2024-01-26,2024-02-02,201449,Brian Keefe,2024-01-25,Brian Keefe promoted to interim head coach
+2024-25,CHA,2024-10-23,2024-10-30,204225,Charles Lee,2024-05-09,Charles Lee hired as head coach
+2024-25,CLE,2024-10-23,2024-11-24,201690,Kenny Atkinson,2024-06-28,Kenny Atkinson hired as head coach
+2024-25,DEN,2025-03-14,2025-04-07,2610,Michael Malone,2025-04-08,Michael Malone fired as head coach
+2024-25,DEN,2025-04-09,2025-04-13,203600,David Adelman,2025-04-08,David Adelman promoted to interim head coach
+2024-25,MEM,2025-03-07,2025-03-27,203624,Taylor Jenkins,2025-03-28,Taylor Jenkins fired as head coach
+2024-25,MEM,2025-03-29,2025-04-13,1642453,Tuomas Iisalo,2025-03-28,Tuomas Iisalo promoted to interim head coach
+2024-25,PHX,2025-04-06,2025-04-13,1371,Mike Budenholzer,2025-04-14,Mike Budenholzer fired as head coach (after the season)
+2024-25,SAC,2024-11-25,2024-12-26,1658,Mike Brown,2024-12-27,Mike Brown fired as head coach
+2024-25,SAC,2024-12-28,2025-04-09,57,Doug Christie,2024-12-27,Doug Christie promoted to interim head coach
+2025-26,NOP,2025-11-16,2025-12-06,202435,James Borrego,2025-11-15,James Borrego hired as interim head coach
+2025-26,POR,2025-10-22,2025-10-22,1497,Chauncey Billups,2025-10-23,Tiago Splitter promoted to interim head coach
+2025-26,POR,2025-10-24,2025-11-18,201168,Tiago Splitter,2025-10-23,Tiago Splitter promoted to interim head coach
+2025-26,POR,2026-04-10,2026-04-12,201168,Tiago Splitter,2026-06-15,Tiago Splitter hired by the Bulls (after the season)

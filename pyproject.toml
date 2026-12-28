@@ -1,0 +1,33 @@
+[project]
+name = "nba-coach-challenge"
+version = "1.0.0"
+description = "Replication package: Do challengers differ in skill or in caution? Evidence from NBA coaches"
+authors = [{ name = "Zhi Li", email = "zli@babson.edu" }]
+license = "MIT"
+license-files = ["LICENSE"]
+readme = "README.md"
+requires-python = ">=3.15"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pdfplumber>=0.11.11",
+    "polars>=2.2.0",
+    "scipy>=1.18.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "statsmodels>=0.15.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.13,<0.15"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = ["nbachallenge", "nbalabels"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

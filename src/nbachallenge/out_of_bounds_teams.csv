@@ -1,0 +1,35 @@
+game_id,period,clock_sec,listed,team,reason
+0022100021,4,92.8,BKN,PHI,L2M report: the call was correct and Maxey (PHI) knocked the ball out; play-by-play: Brooklyn got the ball
+0022100021,4,87.2,BKN,PHI,"L2M report: off Durant (BKN), incorrectly given to the Nets"
+0022100069,4,118.8,SAS,DAL,L2M report: the call was incorrect and the ball last touched White (SAS)
+0022100180,4,61.0,SAC,OKC,"L2M report: off Holmes (SAC), should have been Oklahoma City's ball"
+0022100250,4,26.9,NYK,CHI,"L2M report: off Barrett (NYK), should have been Chicago's ball"
+0022100336,4,98.0,MIN,BKN,L2M report: the call was correct and Durant (BKN) touched the ball last
+0022100422,4,106.0,NOP,OKC,"L2M report: off Jones (NOP), should have been Oklahoma City's ball"
+0022100638,4,94.0,SAS,CLE,"L2M report: given to San Antonio, should have been Cleveland's ball"
+0022200614,4,93.1,UTA,CLE,L2M report: the call was correct and Stevens (CLE) touched the ball last
+0022200697,4,52.7,IND,PHX,"L2M report: off McConnell (IND), Phoenix should have kept the ball"
+0022200784,4,77.6,MIL,LAC,L2M report: the call was correct and Powell (LAC) touched the ball last
+0022200784,4,70.0,MIL,LAC,L2M report: the call was correct and George (LAC) touched the ball last
+0022200856,4,5.1,TOR,DET,L2M report: the call was correct and Livers (DET) deflected the ball out
+0022200859,4,110.0,UTA,IND,"L2M report: off Olynyk (UTA), Indiana should have kept the ball"
+0022201001,4,3.7,BKN,MIN,L2M report: the call was correct and McDaniels (MIN) touched the ball last
+0022201010,4,47.2,DAL,MEM,L2M report: the call was correct and Brooks (MEM) touched the ball last
+0022201019,4,52.4,LAL,NYK,L2M report: the ball did not go out of bounds; play-by-play: the Lakers got the ball
+0022201050,5,34.1,CHI,MIN,L2M report: the call was correct and McDaniels (MIN) touched the ball last
+0022201072,6,75.2,CHI,PHI,L2M report: the call was correct and Reed (PHI) stepped on the baseline
+0022201086,4,115.0,DAL,GSW,L2M report: the call was correct after a Golden State shot; play-by-play: Dallas got the ball
+0022201086,4,29.8,GSW,DAL,L2M report: the call was correct and gave Golden State the ball
+0022300005,4,101.5,GSW,,"L2M report: a review of a possible hostile act, not an out-of-bounds call"
+0022300012,4,24.8,MEM,UTA,"L2M report: off Biyombo (MEM), should have been Utah's ball"
+0022300034,4,14.6,NOP,DEN,"L2M report: off Jones (NOP), Denver should have kept the ball"
+0022300741,4,32.2,POR,DET,L2M report: the call was correct and Thompson (DET) deflected the ball out
+0022400231,4,93.8,LAL,NOP,L2M report: by the out-of-bounds call it should have been New Orleans' ball
+0022400904,4,118.0,CHA,CLE,"L2M report: off Bridges (CHA), should have been Cleveland's ball"
+0022401102,6,19.5,MIN,DEN,"L2M report: off Randle (MIN), should have been Denver's ball"
+0022500054,4,76.4,HOU,DEN,L2M report: the call was correct and Murray (DEN) touched the ball last
+0022500076,4,33.5,DEN,SAS,L2M report: the call was correct; play-by-play: Denver kept the ball
+0022500238,5,47.7,DAL,POR,"L2M report: off Flagg (DAL), Portland should have kept the ball"
+0022500355,4,3.5,LAC,MIN,L2M report: the call was correct and McDaniels (MIN) touched the ball last
+0022500393,4,113.2,UTA,ORL,L2M report: the call was correct and Carter Jr. (ORL) touched the ball last
+0022600008,4,57.6,BOS,NYK,"L2M report: off Pritchard (BOS), should have been New York's ball"
